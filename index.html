@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrandUp Creatives — Freelance Design Studio</title>
+  <meta name="description" content="BrandUp Creatives — Freelance design studio offering posters, reels, branding, and creative content.">
+  <style>
+    :root {
+      --bg: #f8fafc; --text: #111; --accent: #0ea5a4; --card: #fff; --muted: #64748b;
+    }
+    body {margin: 0; font-family: "Poppins", sans-serif; background: var(--bg); color: var(--text);}
+    header {background: var(--accent); color: white; padding: 50px 0; text-align: center;}
+    header h1 {margin: 0; font-size: 2.2rem;}
+    header p {margin-top: 8px; color: #e0f2f1;}
+    .container {max-width: 900px; margin: 40px auto; padding: 0 20px;}
+    .section {background: var(--card); padding: 25px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 6px 16px rgba(0,0,0,0.06);}
+    .section h2 {color: var(--accent);}
+    a.cta {display: inline-block; padding: 10px 18px; background: var(--accent); color: #fff; border-radius: 8px; text-decoration: none;}
+    footer {text-align: center; padding: 30px 0; color: var(--muted);}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BrandUp Creatives</h1>
+    <p>Freelance Design Studio • Posters • Reels • Branding</p>
+  </header>
+  <div class="container">
+    <div class="section">
+      <h2>About Us</h2>
+      <p>We help small businesses and creators grow through premium, affordable design — posters, reels, and full branding packs.</p>
+    </div>
+    <div class="section">
+      <h2>Services</h2>
+      <ul>
+        <li>🎨 Monthly Design Packs (from ₹499)</li>
+        <li>📱 Social Media Posters & Reels</li>
+        <li>🧠 Brand Identity & Logo Design</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>Contact</h2>
+      <p>📩 <strong>Email:</strong> brandupcreatives@gmail.com</p>
+      <p>📷 <strong>Instagram:</strong> <a href="https://instagram.com/brandupcreatives" target="_blank">@brandupcreatives</a></p>
+      <a href="mailto:brandupcreatives@gmail.com" class="cta">Contact Us</a>
+    </div>
+  </div>
+  <footer>© <span id="yr"></span> BrandUp Creatives — All Rights Reserved.</footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
